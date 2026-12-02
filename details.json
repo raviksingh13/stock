@@ -1,43 +1,321 @@
 {
+  "surface-pro-7-plus": {
+    "about": "Microsoft Surface Pro 7+ is a 12.3-inch Windows 2-in-1 tablet with a sharp 3:2 PixelSense touchscreen. It is light at around 770 g (without a keyboard cover) and has one USB-C and one USB-A port, so it works with docks, drives and displays. Face sign-in, Wi-Fi 6 and front and rear cameras make it a good everyday machine for study, work and video calls.",
+    "highlights": [
+      "12.3-inch PixelSense touchscreen, 2736 x 1824, 3:2 aspect ratio",
+      "Face sign-in with Windows Hello camera",
+      "USB-C, USB-A, Surface Connect and microSD card slot",
+      "Wi-Fi 6 and Bluetooth 5.0",
+      "Stereo speakers with Dolby Atmos",
+      "Light and portable at about 770 g"
+    ],
+    "specs": {
+      "Display": "12.3-inch PixelSense, 2736 x 1824 (267 PPI), 3:2, 10-point multi-touch",
+      "Ports": "1 x USB-C, 1 x USB-A, Surface Connect, 3.5 mm headphone jack, microSDXC card reader",
+      "Cameras": "5 MP front (1080p video), 8 MP rear autofocus (1080p video), Windows Hello face camera",
+      "Wireless": "Wi-Fi 6 (802.11ax), Bluetooth 5.0",
+      "Audio": "1.6 W stereo speakers with Dolby Atmos",
+      "Battery life": "Up to 15 hours typical use (Microsoft figure for a new unit)",
+      "Weight": "770 g (i5 model, without Type Cover)",
+      "Dimensions": "292 x 201 x 8.5 mm"
+    },
+    "notes": "Specs are the manufacturer's published figures for this model. Battery life is the figure for a new unit, so a pre-owned battery will give less. Options that varied when new, such as a fingerprint reader or backlit keyboard, differ between units, so ask me if you need a specific one. Keyboard cover and pen are sold separately by Microsoft, so ask me what comes with the unit."
+  },
+  "thinkpad-l13-yoga": {
+    "about": "Lenovo ThinkPad L13 Yoga Gen 2 is a compact 13.3-inch business 2-in-1 with a 360 degree hinge, a 10-point touchscreen and a strong set of ports including Thunderbolt 4 and full-size HDMI. It has an aluminium top, a spill-resistant keyboard, a camera privacy shutter and has passed MIL-STD-810H durability tests.",
+    "highlights": [
+      "13.3-inch Full HD touchscreen, 360 degree hinge",
+      "Thunderbolt 4, USB-C, HDMI 2.0 and two USB-A ports",
+      "MIL-STD-810H tested for durability",
+      "Camera privacy shutter, TPM 2.0 and Kensington lock slot",
+      "Spill-resistant ThinkPad keyboard",
+      "Fast charge to 80% in about an hour with the 65 W adapter"
+    ],
+    "specs": {
+      "Display": "13.3-inch Full HD (1920 x 1080) IPS, 300 nits, 10-point touch",
+      "Ports": "Thunderbolt 4, USB-C 3.2 Gen 2, HDMI 2.0, 2 x USB 3.2 Gen 1, microSD reader, headphone/mic combo jack",
+      "Camera": "720p HD with privacy shutter",
+      "Audio": "2 x 2 W stereo speakers, Dolby Audio Premium, dual microphones",
+      "Wireless": "Bluetooth 5.1 (Wi-Fi 6 or Wi-Fi 5 depending on configuration)",
+      "Battery": "46 Wh, Rapid Charge to 80% in 1 hour with 65 W adapter",
+      "Pen": "Supports ThinkPad Pen Pro (garage slot on pen models only)",
+      "Weight": "From 1.44 kg",
+      "Dimensions": "311.5 x 219 x 17.6 mm",
+      "Security": "TPM 2.0, Kensington lock slot, BIOS passwords",
+      "Durability": "MIL-STD-810H tested; aluminium top cover"
+    },
+    "notes": "Specs are the manufacturer's published figures for this model. Battery life is the figure for a new unit, so a pre-owned battery will give less. Options that varied when new, such as a fingerprint reader or backlit keyboard, differ between units, so ask me if you need a specific one. The pen is only included on pen configurations, so ask me about this unit."
+  },
+  "latitude-7320": {
+    "about": "Dell Latitude 7320 Detachable is a premium business tablet with a detachable keyboard, closer to a Surface Pro than a normal laptop. It has a bright 3:2 touchscreen, two Thunderbolt 4 ports, active pen support and front and rear cameras. It weighs under 800 g as a tablet.",
+    "highlights": [
+      "13-inch 3:2 FHD+ touchscreen, 500 nits, Gorilla Glass",
+      "Two Thunderbolt 4 ports with power delivery and DisplayPort",
+      "Active pen support",
+      "5 MP front camera and 8 MP rear camera",
+      "Detachable design: about 789 g as a tablet",
+      "TPM 2.0 and Dell SafeBIOS security"
+    ],
+    "specs": {
+      "Display": "13.0-inch 3:2 FHD+ (1920 x 1280), 500 nits, ComfortView Plus, Gorilla Glass touch",
+      "Ports": "2 x Thunderbolt 4 (USB-C, power delivery, DisplayPort), universal audio jack, lock slot",
+      "Cameras": "5 MP front (1080p), 8 MP rear (1080p), optional IR camera for Windows Hello",
+      "Wireless": "Intel Wi-Fi 6 AX201, Bluetooth 5.1",
+      "Audio": "Stereo speakers with MaxxAudio Pro, dual-array microphones",
+      "Battery": "40 Wh, ExpressCharge support",
+      "Weight": "789 g tablet only, keyboard 351 g",
+      "Dimensions": "Tablet 288.4 x 207.9 x 8.44 mm",
+      "Security": "TPM 2.0 (FIPS 140-2 certified)"
+    },
+    "notes": "Specs are the manufacturer's published figures for this model. Battery life is the figure for a new unit, so a pre-owned battery will give less. Options that varied when new, such as a fingerprint reader or backlit keyboard, differ between units, so ask me if you need a specific one. Dell sells the keyboard and pen separately, so ask me whether this unit includes them."
+  },
+  "latitude-3420": {
+    "about": "Dell Latitude 3420 is a no-fuss 14-inch business laptop with a full set of ports (HDMI, USB-A, USB-C, Gigabit Ethernet and a microSD slot), which makes it easy to connect to monitors, networks and older accessories without a dock. It is a solid choice for office work, study and general use.",
+    "highlights": [
+      "14-inch business laptop, about 1.52 kg",
+      "HDMI, USB-C, three USB-A, Gigabit Ethernet and microSD",
+      "USB-C with DisplayPort and power delivery",
+      "720p webcam with dual microphones",
+      "Island-style keyboard with Windows Precision touchpad"
+    ],
+    "specs": {
+      "Display": "14-inch (HD or Full HD depending on configuration)",
+      "Ports": "HDMI 1.4, USB-C 3.2 Gen 2 (DisplayPort, power delivery), 2 x USB 3.2 Gen 1 (one with PowerShare), 1 x USB 2.0, RJ-45 Gigabit Ethernet, microSD, universal audio jack, lock slot",
+      "Camera": "720p HD",
+      "Audio": "2 speakers (2 W average), dual digital-array microphones",
+      "Weight": "1.52 kg (varies by configuration)",
+      "Dimensions": "326 x 226 x 17.6 mm"
+    },
+    "notes": "Specs are the manufacturer's published figures for this model. Battery life is the figure for a new unit, so a pre-owned battery will give less. Options that varied when new, such as a fingerprint reader or backlit keyboard, differ between units, so ask me if you need a specific one."
+  },
+  "latitude-5330": {
+    "about": "Dell Latitude 5330 2-in-1 is a slim 13.3-inch business convertible with a Full HD screen that folds back into tent and tablet modes. It has two Thunderbolt 4 ports and HDMI 2.0, and the 12th Gen Intel Core processor makes it a quick, light travel laptop.",
+    "highlights": [
+      "13.3-inch Full HD 2-in-1 that flips into tent and tablet modes",
+      "Two Thunderbolt 4 ports plus HDMI 2.0 and USB-A",
+      "12th Gen Intel Core i5",
+      "Wi-Fi 6 (802.11ax) and Bluetooth 5.2",
+      "About 1.32 kg"
+    ],
+    "specs": {
+      "Display": "13.3-inch Full HD (1920 x 1080) IPS",
+      "Ports": "2 x Thunderbolt 4 (power delivery, DisplayPort), 2 x USB-A 3.2 Gen 1 (one with Sleep and Charge), HDMI 2.0, microSD reader, 3.5 mm combo audio jack",
+      "Wireless": "Wi-Fi 6 (802.11ax), Bluetooth 5.2",
+      "Audio": "2 x 2.5 W stereo speakers, dual-array microphones",
+      "Weight": "From 1.32 kg",
+      "Dimensions": "305.7 x 207.5 x 16.9 mm (front) to 18.4 mm"
+    },
+    "notes": "Specs are the manufacturer's published figures for this model. Battery life is the figure for a new unit, so a pre-owned battery will give less. Options that varied when new, such as a fingerprint reader or backlit keyboard, differ between units, so ask me if you need a specific one."
+  },
+  "latitude-7430": {
+    "about": "Dell Latitude 7430 2-in-1 is a premium 14-inch convertible with an aluminium and carbon build. It has two Thunderbolt 4 ports, HDMI 2.0 and a Full HD screen that flips into tent and tablet modes. The 12th Gen Intel Core i5 handles everyday business work comfortably.",
+    "highlights": [
+      "14-inch Full HD 2-in-1 that flips into tent and tablet modes",
+      "Two Thunderbolt 4 ports with power delivery and DisplayPort",
+      "HDMI 2.0 and USB-A",
+      "Aluminium and carbon construction",
+      "Wi-Fi 6 (802.11ax)",
+      "12th Gen Intel Core i5"
+    ],
+    "specs": {
+      "Display": "14-inch Full HD (1920 x 1080) IPS",
+      "Ports": "2 x Thunderbolt 4 (power delivery, DisplayPort), 1 x USB-A 3.2 Gen 1 (Sleep and Charge), HDMI 2.0, 3.5 mm combo audio jack",
+      "Wireless": "Wi-Fi 6 (802.11ax)",
+      "Dimensions": "About 321 x 209 x 16 to 19 mm",
+      "Build": "Aluminium and carbon chassis"
+    },
+    "notes": "Specs are the manufacturer's published figures for this model. Battery life is the figure for a new unit, so a pre-owned battery will give less. Options that varied when new, such as a fingerprint reader or backlit keyboard, differ between units, so ask me if you need a specific one."
+  },
+  "latitude-5420": {
+    "about": "Dell Latitude 5420 is a 14-inch business laptop with a Core i7 processor and a strong port selection: two Thunderbolt 4 ports, two USB-A, full-size HDMI, Gigabit Ethernet and a microSD slot. It is built for office work and handles multitasking well.",
+    "highlights": [
+      "14-inch Full HD business laptop",
+      "Intel Core i7 (11th Gen) for faster multitasking",
+      "Two Thunderbolt 4 ports, two USB-A, HDMI 2.0 and Gigabit Ethernet",
+      "microSD card reader",
+      "Wi-Fi 6 (802.11ax)",
+      "About 1.4 kg"
+    ],
+    "specs": {
+      "Display": "14-inch Full HD (1920 x 1080) IPS",
+      "Ports": "2 x Thunderbolt 4 (power delivery, DisplayPort), 2 x USB-A 3.2 Gen 1 (one with Sleep and Charge), HDMI 2.0, Gigabit Ethernet, microSD reader",
+      "Wireless": "Wi-Fi 6 (802.11ax)",
+      "Weight": "1.40 kg",
+      "Dimensions": "321.3 x 212 x 20.9 mm"
+    },
+    "notes": "Specs are the manufacturer's published figures for this model. Battery life is the figure for a new unit, so a pre-owned battery will give less. Options that varied when new, such as a fingerprint reader or backlit keyboard, differ between units, so ask me if you need a specific one."
+  },
+  "acer-travelmate-p414": {
+    "about": "Acer TravelMate Spin P4 (P414) is a 14-inch business 2-in-1 with a Full HD multi-touch screen, a long-lasting 56 Wh battery and a wide set of ports including Thunderbolt 4, HDMI and Gigabit Ethernet. It suits study and light office work.",
+    "highlights": [
+      "14-inch Full HD multi-touch screen, 2-in-1 design",
+      "Thunderbolt 4, two USB-A, HDMI, Gigabit Ethernet and microSD",
+      "56 Wh battery, rated up to 13.5 hours when new",
+      "Wi-Fi 6 and Bluetooth 5.0",
+      "Fingerprint reader, TPM and Kensington lock slot (on the Acer model listed)",
+      "Backlit keyboard (on the Acer model listed)"
+    ],
+    "specs": {
+      "Display": "14-inch Full HD (1920 x 1080) IPS, multi-touch",
+      "Ports": "1 x USB-C 3.2 Gen 2 (Thunderbolt 4, DisplayPort, charging), 2 x USB-A 3.2 Gen 2, HDMI, RJ-45 Gigabit Ethernet, microSD reader",
+      "Wireless": "Wi-Fi 6 (802.11ax), Bluetooth 5.0",
+      "Battery": "56 Wh 3-cell, up to 13.5 hours (Acer figure for a new unit)",
+      "Power": "65 W adapter",
+      "Weight": "About 1.51 kg",
+      "Dimensions": "325 x 236 x 17.9 mm",
+      "Security": "Fingerprint reader, TPM, Kensington lock, Acer ProShield Plus"
+    },
+    "notes": "Specs are the manufacturer's published figures for this model. Battery life is the figure for a new unit, so a pre-owned battery will give less. Options that varied when new, such as a fingerprint reader or backlit keyboard, differ between units, so ask me if you need a specific one. Specs follow Acer's TMP414RN-51 model. An active stylus came with that model when new, so ask me whether one is included."
+  },
+  "galaxy-a17": {
+    "about": "Samsung Galaxy A17 5G is a big-screen everyday phone with a bright 6.7-inch Super AMOLED display, a 50 MP main camera with optical stabilisation and a 5000 mAh battery. It runs Android 15 and Samsung promises up to six major Android updates.",
+    "highlights": [
+      "6.7-inch Super AMOLED, 90 Hz, up to 800 nits",
+      "50 MP main camera with OIS, plus ultrawide and macro",
+      "5000 mAh battery with 25 W charging",
+      "Up to 6 major Android upgrades",
+      "Dual SIM (nano plus nano or eSIM) and microSD slot",
+      "NFC and side fingerprint sensor"
+    ],
+    "specs": {
+      "Display": "6.7-inch Super AMOLED, 1080 x 2340 (~385 PPI), 90 Hz, Gorilla Glass Victus",
+      "Rear cameras": "50 MP wide (f/1.8, OIS), 5 MP ultrawide, 2 MP macro",
+      "Selfie camera": "13 MP (f/2.0)",
+      "Battery": "5000 mAh, 25 W wired charging",
+      "SIM and storage": "Nano-SIM plus nano-SIM or eSIM; microSDXC (shares the SIM slot)",
+      "Connectivity": "5G, USB Type-C 2.0, NFC, no 3.5 mm headphone jack",
+      "Durability": "IP54 (dust and splash resistant)",
+      "Software": "Android 15, One UI 7, up to 6 major Android upgrades",
+      "Weight": "192 g",
+      "Dimensions": "164.4 x 77.9 x 7.5 mm",
+      "Released": "August 2025"
+    },
+    "notes": "Specs are the manufacturer's published figures for this model."
+  },
+  "galaxy-xcover6-pro": {
+    "about": "Samsung Galaxy XCover6 Pro is a rugged 5G phone built for work and the outdoors. It is IP68 water and dust resistant, MIL-STD-810H tested and drop-resistant to 1.5 m, and it has a user-removable 4050 mAh battery you can swap, a 120 Hz screen and a dedicated microSD slot.",
+    "highlights": [
+      "Rugged: IP68 water and dust resistant, MIL-STD-810H, 1.5 m drop resistance",
+      "Removable 4050 mAh battery",
+      "6.6-inch 120 Hz display with Gorilla Glass Victus+",
+      "50 MP main camera plus ultrawide",
+      "Dual nano-SIM and dedicated microSD slot",
+      "NFC and side fingerprint sensor"
+    ],
+    "specs": {
+      "Display": "6.6-inch PLS LCD, 1080 x 2408 (~400 PPI), 120 Hz, Gorilla Glass Victus+",
+      "Rear cameras": "50 MP wide (f/1.8) plus 8 MP ultrawide (123 degrees), 4K video",
+      "Selfie camera": "13 MP",
+      "Battery": "4050 mAh, removable; wired charging up to 25 W (depends on market)",
+      "SIM and storage": "Dual nano-SIM plus microSDXC slot",
+      "Durability": "IP68 (1.5 m for 35 min), 1.5 m drop resistant, MIL-STD-810H",
+      "Software": "Launched on Android 12, updatable to Android 15 and One UI 7",
+      "Weight": "235 g",
+      "Dimensions": "168.8 x 79.9 x 9.9 mm",
+      "Released": "July 2022"
+    },
+    "notes": "Specs are the manufacturer's published figures for this model. Ask me about the battery condition and whether a charger is included."
+  },
+  "surface-dock-2": {
+    "about": "Microsoft Surface Dock 2 turns one Surface Connect cable into eight extra ports: four USB-C, two USB-A, Gigabit Ethernet and an audio jack. It sends power to the Surface at up to 120 W and supports two 4K displays at 60 Hz on newer Surface devices (Surface Pro 7 and later).",
+    "highlights": [
+      "Four USB-C and two USB-A ports, all USB 3.2 Gen 2",
+      "Dual 4K at 60 Hz on newer Surface devices",
+      "Up to 120 W power to the Surface over Surface Connect",
+      "Gigabit Ethernet and 3.5 mm audio in/out",
+      "Kensington lock slot"
+    ],
+    "specs": {
+      "Front ports": "2 x USB-C (USB 3.2 Gen 2, 15 W each)",
+      "Rear ports": "2 x USB-C (USB 3.2 Gen 2, DisplayPort 1.4a, 7.5 W), 2 x USB-A 3.2 Gen 2 (7.5 W)",
+      "Network": "1 x Gigabit Ethernet",
+      "Audio": "3.5 mm audio in/out",
+      "Host connection": "Surface Connect (80 cm cable), 120 W to the host",
+      "Power supply": "199 W external supply (as sold new)",
+      "Displays": "Dual 4K at 60 Hz (newer Surface devices); dual 4K at 30 Hz (older)",
+      "Works with": "Surface Pro 5th Gen and later, Surface Laptop (all), Surface Book 2 and later, Surface Go (all), Surface Laptop Go, Surface Laptop Studio",
+      "Requires": "Windows 10 version 1809 or later"
+    },
+    "notes": "Specs are the manufacturer's published figures. What's included with pre-owned stock (power adapter, cables) can vary, so message me to confirm before you buy."
+  },
+  "hp-usb-c-dock-g5": {
+    "about": "HP USB-C Dock G5 connects a laptop to two monitors, wired network, USB devices and power through a single USB-C cable. It delivers up to 100 W to the laptop and works with HP and other brands of laptop, as well as Windows, macOS and ChromeOS. It is in like-new condition and comes with its 120 W power adapter.",
+    "highlights": [
+      "One USB-C cable for power, displays, network and USB",
+      "Up to 100 W power delivery to the laptop",
+      "2 x DisplayPort and 1 x HDMI 2.0 video outputs",
+      "4 x USB 3.0, 1 x USB-C, Gigabit Ethernet and audio jack",
+      "Works with HP and other laptops, Windows, macOS and ChromeOS",
+      "120 W power adapter included"
+    ],
+    "specs": {
+      "Ports (front)": "1 x USB-C (15 W data and power), built-in USB-C host cable",
+      "Ports (side)": "2 x USB 3.0 charging, 1 x combo audio jack",
+      "Ports (back)": "2 x USB 3.0 charging, 2 x DisplayPort, 1 x HDMI 2.0, 1 x RJ-45 Ethernet, lock slot",
+      "Power to laptop": "Up to 100 W over USB-C",
+      "Video": "2 x DisplayPort plus HDMI 2.0 (laptop needs USB-C with DisplayPort Alt Mode)",
+      "Compatibility": "HP and other laptops, MacBook; Windows 10/11, macOS, ChromeOS",
+      "Weight": "0.75 kg",
+      "Dimensions": "12.2 x 12.2 x 4.5 cm"
+    },
+    "notes": "Specs are the manufacturer's published figures. Ask me if you need a particular cable or lock."
+  },
   "latitude-5320": {
-    "about": "Dell Latitude 5320 2-in-1 business laptop. The 13.3-inch touchscreen folds back 360 degrees, so it works as a laptop, in tent mode, or as a tablet. It has an 11th Gen Intel Core i5-1135G7 processor, 16 GB of RAM and a 256 GB SSD, with Windows 11 installed and ready to use.",
+    "about": "Dell Latitude 5320 2-in-1 business laptop. The 13.3-inch Full HD touchscreen folds back 360 degrees, so it works as a laptop, in tent mode, or as a tablet, and it supports a stylus. It has two Thunderbolt 4 ports, HDMI 2.0 and an 11th Gen Intel Core i5-1135G7, with Windows 11 installed and ready to use.",
     "highlights": [
       "2-in-1: screen flips into tent and tablet modes",
-      "Touchscreen with pen and touch support (10 touch points)",
+      "13.3-inch Full HD touchscreen with stylus support",
+      "Two Thunderbolt 4 ports plus HDMI 2.0, USB-A and microSD",
       "11th Gen Intel Core i5-1135G7 with Intel Iris Xe graphics",
-      "16 GB RAM (3200 MT/s) and 256 GB SSD",
-      "Windows 11 installed"
+      "Windows 11 installed",
+      "About 1.32 kg"
     ],
     "specs": {
       "Model": "Dell Latitude 5320 2-in-1",
+      "Display": "13.3-inch Full HD (1920 x 1080), 300 nits, anti-glare, touch and stylus supported",
+      "Ports": "2 x Thunderbolt 4 (power delivery, DisplayPort), 2 x USB 3.2 Gen 1 (one with PowerShare), HDMI 2.0, microSD, universal audio jack, lock slot",
       "Processor model": "Intel Core i5-1135G7, 2.40 GHz",
       "Graphics": "Intel Iris Xe",
       "Memory speed": "3200 MT/s",
       "Usable storage": "238 GB shown in Windows",
-      "Display": "13.3-inch touchscreen, pen and touch",
+      "Audio": "Two speakers (2 W average), digital-array microphones",
+      "Weight": "From 1.32 kg",
+      "Dimensions": "305.7 x 207.5 x 17 mm",
       "Operating system": "Windows 11",
       "Manufactured": "2022"
-    }
+    },
+    "notes": "Specs are the manufacturer's published figures for this model. Battery life is the figure for a new unit, so a pre-owned battery will give less. Options that varied when new, such as a fingerprint reader or backlit keyboard, differ between units, so ask me if you need a specific one. Stylus not included unless stated."
   },
   "thinkpad-x1-yoga-gen6": {
-    "about": "Lenovo ThinkPad X1 Yoga Gen 6, a premium 14-inch 2-in-1 with an aluminium chassis. The touchscreen folds back 360 degrees into tent and tablet modes. It has an 11th Gen Intel Core i5-1135G7 (Intel Evo platform), 16 GB of fast RAM and a 256 GB SSD, with Windows 11 installed and ready to use.",
+    "about": "Lenovo ThinkPad X1 Yoga Gen 6 is a premium 14-inch 2-in-1 with an aluminium chassis and a 16:10 touchscreen that folds back 360 degrees into tent and tablet modes. It has two Thunderbolt 4 ports, HDMI 2.0 and a built-in pen garage. It is an Intel Evo laptop with an 11th Gen Core i5-1135G7, with Windows 11 installed and ready to use.",
     "highlights": [
-      "2-in-1: screen flips into tent and tablet modes",
+      "2-in-1: 14-inch 16:10 touchscreen flips into tent and tablet modes",
+      "Aluminium chassis, MIL-STD-810H tested",
+      "Two Thunderbolt 4 ports plus HDMI 2.0 and two USB-A",
       "Intel Evo platform, 11th Gen Core i5-1135G7, Intel Iris Xe graphics",
-      "16 GB RAM (4267 MT/s) and 256 GB SSD",
-      "Classic ThinkPad keyboard with red TrackPoint and dedicated mouse buttons",
-      "Dolby Atmos speaker system",
-      "Windows 11 installed"
+      "Classic ThinkPad keyboard with red TrackPoint",
+      "Dolby Atmos speakers and a camera privacy shutter",
+      "57 Wh battery with Rapid Charge"
     ],
     "specs": {
       "Model": "Lenovo ThinkPad X1 Yoga Gen 6 (20Y0S13W00)",
+      "Display": "14-inch 16:10 IPS, 10-point multi-touch (WUXGA 1920 x 1200 or 4K depending on configuration)",
+      "Ports": "2 x Thunderbolt 4 / USB4, HDMI 2.0, 2 x USB 3.2 Gen 1 (one Always On), 3.5 mm combo jack",
       "Processor model": "Intel Core i5-1135G7, 2.40 GHz",
       "Graphics": "Intel Iris Xe",
       "Memory speed": "4267 MT/s",
       "Usable storage": "238 GB shown in Windows",
-      "Display": "14-inch touchscreen, 2-in-1",
+      "Camera": "720p with privacy shutter",
+      "Audio": "Stereo speakers with Dolby Atmos, quad-microphone array",
+      "Wireless": "Wi-Fi 6 (Intel AX201), Bluetooth 5.1",
+      "Battery": "57 Wh, Rapid Charge to 80% in 1 hour with 65 W adapter",
+      "Weight": "From 1.40 kg",
+      "Dimensions": "314.4 x 223 x 15 mm",
+      "Security": "Discrete TPM 2.0, Kensington Nano lock slot",
+      "Durability": "Aluminium top and bottom, MIL-STD-810H tested",
       "Operating system": "Windows 11",
       "Manufactured": "2022"
-    }
+    },
+    "notes": "Specs are the manufacturer's published figures for this model. Battery life is the figure for a new unit, so a pre-owned battery will give less. Options that varied when new, such as a fingerprint reader or backlit keyboard, differ between units, so ask me if you need a specific one. The pen garage is built in. Ask me whether a pen is included."
   }
 }
