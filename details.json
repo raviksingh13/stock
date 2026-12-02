@@ -1,0 +1,43 @@
+{
+  "latitude-5320": {
+    "about": "Dell Latitude 5320 2-in-1 business laptop. The 13.3-inch touchscreen folds back 360 degrees, so it works as a laptop, in tent mode, or as a tablet. It has an 11th Gen Intel Core i5-1135G7 processor, 16 GB of RAM and a 256 GB SSD, with Windows 11 installed and ready to use.",
+    "highlights": [
+      "2-in-1: screen flips into tent and tablet modes",
+      "Touchscreen with pen and touch support (10 touch points)",
+      "11th Gen Intel Core i5-1135G7 with Intel Iris Xe graphics",
+      "16 GB RAM (3200 MT/s) and 256 GB SSD",
+      "Windows 11 installed"
+    ],
+    "specs": {
+      "Model": "Dell Latitude 5320 2-in-1",
+      "Processor model": "Intel Core i5-1135G7, 2.40 GHz",
+      "Graphics": "Intel Iris Xe",
+      "Memory speed": "3200 MT/s",
+      "Usable storage": "238 GB shown in Windows",
+      "Display": "13.3-inch touchscreen, pen and touch",
+      "Operating system": "Windows 11",
+      "Manufactured": "2022"
+    }
+  },
+  "thinkpad-x1-yoga-gen6": {
+    "about": "Lenovo ThinkPad X1 Yoga Gen 6, a premium 14-inch 2-in-1 with an aluminium chassis. The touchscreen folds back 360 degrees into tent and tablet modes. It has an 11th Gen Intel Core i5-1135G7 (Intel Evo platform), 16 GB of fast RAM and a 256 GB SSD, with Windows 11 installed and ready to use.",
+    "highlights": [
+      "2-in-1: screen flips into tent and tablet modes",
+      "Intel Evo platform, 11th Gen Core i5-1135G7, Intel Iris Xe graphics",
+      "16 GB RAM (4267 MT/s) and 256 GB SSD",
+      "Classic ThinkPad keyboard with red TrackPoint and dedicated mouse buttons",
+      "Dolby Atmos speaker system",
+      "Windows 11 installed"
+    ],
+    "specs": {
+      "Model": "Lenovo ThinkPad X1 Yoga Gen 6 (20Y0S13W00)",
+      "Processor model": "Intel Core i5-1135G7, 2.40 GHz",
+      "Graphics": "Intel Iris Xe",
+      "Memory speed": "4267 MT/s",
+      "Usable storage": "238 GB shown in Windows",
+      "Display": "14-inch touchscreen, 2-in-1",
+      "Operating system": "Windows 11",
+      "Manufactured": "2022"
+    }
+  }
+}

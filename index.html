@@ -144,6 +144,42 @@ textarea { min-height: 64px; resize: vertical; }
 .lb img { grid-column: 2; max-width: 100%; max-height: 100%; margin: auto; object-fit: contain; touch-action: pan-y; }
 .lb button { background: rgba(255,255,255,.14); color: #fff; border: 0; border-radius: 999px; width: 44px; height: 44px; font-size: 26px; line-height: 1; cursor: pointer; }
 #lbprev { grid-column: 1; grid-row: 2; } #lbnext { grid-column: 3; grid-row: 2; }
+
+/* Product detail view (#/item/<id>) */
+.name a { color: inherit; text-decoration: none; }
+.name a:hover, .name a:focus-visible { text-decoration: underline; }
+.more { font-size: 13px; color: var(--accent); text-decoration: none; font-weight: 600; }
+.more:hover { text-decoration: underline; }
+.back { display: inline-block; margin: 0 0 12px; color: var(--accent); font-weight: 600; text-decoration: none; }
+.back:hover { text-decoration: underline; }
+.pd { display: grid; gap: 18px; }
+.gal { display: grid; gap: 10px; min-width: 0; align-content: start; }
+.gmain { background: var(--tile); border: 1px solid var(--line); border-radius: 10px; aspect-ratio: 4 / 3; display: grid; place-items: center; overflow: hidden; padding: 0; color: var(--muted); }
+.gmain.has { cursor: zoom-in; }
+.gmain svg { width: 96px; height: 96px; }
+.gmain img { width: 100%; height: 100%; object-fit: contain; display: block; background: var(--surface); }
+.thumbs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; }
+.thumbs button { flex: none; width: 72px; height: 54px; padding: 0; border: 2px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--tile); cursor: pointer; }
+.thumbs button[aria-current="true"] { border-color: var(--accent); }
+.thumbs img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.info { display: grid; gap: 12px; align-content: start; min-width: 0; }
+.info h2.title { font-family: var(--font-display); font-weight: 700; font-size: 1.55rem; line-height: 1.15; margin: 0; overflow-wrap: anywhere; }
+.info .price { font-size: 1.9rem; }
+.buy { display: grid; gap: 10px; padding: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
+.buy .row { margin: 0; }
+.secs { grid-column: 1 / -1; display: grid; gap: 16px; }
+.sec { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+.sec h3 { font-family: var(--font-display); font-size: 1.05rem; margin: 0 0 8px; }
+.sec p { margin: 0; }
+.sec ul { margin: 0; padding-left: 20px; display: grid; gap: 4px; }
+.stbl { display: grid; margin: 0; }
+.stbl div { display: grid; grid-template-columns: minmax(96px, 36%) minmax(0, 1fr); gap: 10px; padding: 7px 0; border-top: 1px solid var(--line); }
+.stbl div:first-child { border-top: 0; }
+.stbl dt { color: var(--muted); }
+.stbl dd { margin: 0; font-weight: 500; overflow-wrap: anywhere; }
+@media (min-width: 1000px) {
+  .pd { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 24px; }
+}
 </style>
 </head>
 <body>
@@ -158,6 +194,7 @@ textarea { min-height: 64px; resize: vertical; }
   <div class="main">
   <div class="chips" id="chips" role="group" aria-label="Filter by type"></div>
   <div class="list" id="list"></div>
+  <div id="detail" hidden></div>
   </div>
 
   <aside class="side">
@@ -325,7 +362,7 @@ function renderList() {
     const card = el("article", "card");
     const ph = photo(it);
     const body = el("div", "body");
-    body.appendChild(el("h3", "name", it.name));
+    const h = el("h3", "name"); const a = el("a", null, it.name); a.href = "#/item/" + encodeURIComponent(it.id); a.onclick = () => { listY = window.scrollY; }; h.appendChild(a); body.appendChild(h);
     if (it.spec) body.appendChild(el("p", "spec", it.spec));
     const specs = [["Processor", it.cpu], ["RAM", it.ram], ["Storage", it.disk]].filter(x => x[1]);
     if (specs.length) {
@@ -338,19 +375,10 @@ function renderList() {
     if (it.dealQty && it.dealPrice != null) meta.appendChild(el("span", "tag", "Buy " + it.dealQty + " for " + money(it.dealPrice)));
     if (it.stock <= 2) meta.appendChild(el("span", "tag low", "Only " + it.stock + " left"));
     body.appendChild(meta);
+    const more = el("a", "more", "View details \u203a"); more.href = a.href; more.onclick = a.onclick; body.appendChild(more);
     const row = el("div", "row");
     row.appendChild(it.price == null ? el("span", "price ask", "Ask for price") : el("span", "price", money(it.price)));
-    const step = el("div", "step"); step.dataset.id = it.id;
-    const minus = el("button", null, "−"); minus.type = "button"; minus.setAttribute("aria-label", "Remove one " + it.name);
-    const out = document.createElement("output"); out.textContent = qty[it.id] || 0;
-    const plus = el("button", null, "+"); plus.type = "button"; plus.setAttribute("aria-label", "Add one " + it.name);
-    const sync = () => {
-      const q = qty[it.id] || 0; out.textContent = q;
-      minus.disabled = q === 0; plus.disabled = q >= it.stock; step.classList.toggle("on", q > 0);
-    };
-    minus.onclick = () => { qty[it.id] = Math.max(0, (qty[it.id] || 0) - 1); sync(); renderOrder(); };
-    plus.onclick = () => { qty[it.id] = Math.min(it.stock, (qty[it.id] || 0) + 1); sync(); renderOrder(); };
-    step.append(minus, out, plus); sync();
+    const step = makeStepper(it);
     row.appendChild(step); body.appendChild(row);
     card.append(ph, body); box.appendChild(card);
   });
@@ -449,14 +477,108 @@ document.addEventListener("keydown", e => { if ($("lb").hidden) return; if (e.ke
 let tx = null;
 $("lbimg").addEventListener("touchstart", e => { tx = e.touches[0].clientX; }, { passive: true });
 $("lbimg").addEventListener("touchend", e => { if (tx == null || lbList.length < 2) return; const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 40) stepLB(dx < 0 ? 1 : -1); tx = null; });
+
+let listY = 0, DETAILS = {};
+const BASE_TITLE = document.title;
+function makeStepper(it) {
+  const step = el("div", "step"); step.dataset.id = it.id;
+  const minus = el("button", null, "−"); minus.type = "button"; minus.setAttribute("aria-label", "Remove one " + it.name);
+  const out = document.createElement("output"); out.textContent = qty[it.id] || 0;
+  const plus = el("button", null, "+"); plus.type = "button"; plus.setAttribute("aria-label", "Add one " + it.name);
+  const sync = () => {
+    const q = qty[it.id] || 0; out.textContent = q;
+    minus.disabled = q === 0; plus.disabled = q >= it.stock; step.classList.toggle("on", q > 0);
+  };
+  minus.onclick = () => { qty[it.id] = Math.max(0, (qty[it.id] || 0) - 1); sync(); renderOrder(); };
+  plus.onclick = () => { qty[it.id] = Math.min(it.stock, (qty[it.id] || 0) + 1); sync(); renderOrder(); };
+  step.append(minus, out, plus); sync();
+  return step;
+}
+function section(title, child) { const s = el("section", "sec"); s.appendChild(el("h3", null, title)); s.appendChild(child); return s; }
+function renderDetail(id) {
+  const box = $("detail"); box.textContent = "";
+  const back = el("a", "back", "← All items"); back.href = "#/"; box.appendChild(back);
+  const it = ITEMS.find(i => i.id === id);
+  if (!it) { box.appendChild(el("p", "empty", "Sorry, this item is no longer available.")); document.title = BASE_TITLE; return; }
+  document.title = it.name + " · Laptop Stock List";
+  const d = DETAILS[id] || {};
+  const pd = el("div", "pd");
+
+  // Gallery
+  const gal = el("div", "gal");
+  const gmain = el("button", "gmain"); gmain.type = "button"; gmain.appendChild(icon(it.icon)); gmain.disabled = true;
+  const thumbs = el("div", "thumbs"); thumbs.hidden = true;
+  gal.append(gmain, thumbs);
+  findPhotos(it).then(list => {
+    if (!list.length) return;
+    let cur = 0;
+    const show = i => {
+      cur = i; gmain.textContent = "";
+      const im = document.createElement("img"); im.src = list[i]; im.alt = it.name + " photo " + (i + 1) + " of " + list.length; gmain.appendChild(im);
+      [...thumbs.children].forEach((t, k) => t.setAttribute("aria-current", String(k === i)));
+    };
+    gmain.disabled = false; gmain.classList.add("has"); gmain.setAttribute("aria-label", "Enlarge photo of " + it.name);
+    gmain.onclick = () => openLB(it, cur);
+    list.forEach((u, i) => {
+      const t = el("button"); t.type = "button"; t.setAttribute("aria-label", "Show photo " + (i + 1));
+      const im = document.createElement("img"); im.src = u; im.alt = ""; t.appendChild(im); t.onclick = () => show(i); thumbs.appendChild(t);
+    });
+    thumbs.hidden = list.length < 2; show(0);
+  });
+
+  // Title, price, buy box
+  const info = el("div", "info");
+  info.appendChild(el("h2", "title", it.name));
+  if (it.spec) info.appendChild(el("p", "spec", it.spec));
+  info.appendChild(it.price == null ? el("span", "price ask", "Ask for price") : el("span", "price", money(it.price)));
+  const meta = el("div", "meta"); meta.appendChild(el("span", "tag", it.cond));
+  if (it.dealQty && it.dealPrice != null) meta.appendChild(el("span", "tag", "Buy " + it.dealQty + " for " + money(it.dealPrice)));
+  meta.appendChild(el("span", it.stock <= 2 ? "tag low" : "tag", it.stock <= 2 ? "Only " + it.stock + " left" : it.stock + " in stock"));
+  info.appendChild(meta);
+  const buy = el("div", "buy"); const row = el("div", "row");
+  row.appendChild(el("span", null, "Quantity")); row.appendChild(makeStepper(it)); buy.appendChild(row);
+  const go = el("button", "btn primary", "Review order and send"); go.type = "button"; go.onclick = () => $("order").scrollIntoView({ block: "start" }); buy.appendChild(go);
+  const cp = el("button", "btn", "Copy link to this item"); cp.type = "button";
+  cp.onclick = async () => { try { await navigator.clipboard.writeText(location.href); cp.textContent = "Link copied"; } catch (e) { cp.textContent = "Copy the address from your browser"; } setTimeout(() => { cp.textContent = "Copy link to this item"; }, 2200); };
+  buy.appendChild(cp);
+  buy.appendChild(el("p", "hint", "Add it to your order, then send the order by email. It is only confirmed once I reply."));
+  info.appendChild(buy);
+  if (d.highlights && d.highlights.length) { const ul = el("ul"); d.highlights.forEach(h => ul.appendChild(el("li", null, h))); info.appendChild(section("Highlights", ul)); }
+  pd.append(gal, info);
+
+  // Lower sections
+  const secs = el("div", "secs");
+  const parts = [];
+  if (it.cpu) parts.push("a " + it.cpu + " processor"); if (it.ram) parts.push(it.ram + " RAM"); if (it.disk) parts.push(it.disk + " storage");
+  const auto = it.name + (it.spec ? " (" + it.spec.replace(/\.$/, "") + ")" : "") + ", " + it.cond.toLowerCase() + (parts.length ? ", with " + parts.join(", ").replace(/, ([^,]*)$/, " and $1") : "") + ".";
+  secs.appendChild(section("About this item", el("p", null, d.about || auto)));
+  const rows = [["Condition", it.cond], ["Category", it.cat], ["Processor", it.cpu], ["RAM", it.ram], ["Storage", it.disk]].filter(x => x[1]);
+  Object.entries(d.specs || {}).forEach(([k, v]) => rows.push([k, v]));
+  const dl = el("dl", "stbl"); rows.forEach(x => { const r = el("div"); r.appendChild(el("dt", null, x[0])); r.appendChild(el("dd", null, x[1])); dl.appendChild(r); });
+  secs.appendChild(section("Specifications", dl));
+  if (d.notes) secs.appendChild(section("Condition notes", el("p", null, d.notes)));
+  const ul = el("ul"); ["Pick-up from Bowden SA 5007, near Bowden train station", "Prices in AUD", "Message me with questions or to ask for more photos"].forEach(t => ul.appendChild(el("li", null, t)));
+  secs.appendChild(section("Buying from me", ul));
+  pd.appendChild(secs);
+  box.appendChild(pd);
+}
+function route() {
+  if (!ITEMS.length) return;
+  const m = location.hash.match(/^#\/item\/([^/?]+)/);
+  $("chips").hidden = $("list").hidden = !!m; $("detail").hidden = !m;
+  if (m) { renderDetail(decodeURIComponent(m[1])); window.scrollTo(0, 0); }
+  else { document.title = BASE_TITLE; renderChips(); renderList(); window.scrollTo(0, listY); }
+}
+window.addEventListener("hashchange", route);
 async function init() {
   try {
     const r = await fetch("stock.csv?" + Date.now());
     if (!r.ok) throw new Error(r.status);
     ITEMS = parseStock(await r.text());
   } catch (e) { $("list").textContent = "The stock list could not load. Please refresh."; return; }
-  $("updated").textContent = (UPDATED ? "Updated " + UPDATED + ". " : "") + "Tap + to add what you want, then send the order.";
-  renderChips(); renderList(); renderOrder();
+  try { const r = await fetch("details.json?" + Date.now()); if (r.ok) DETAILS = await r.json(); } catch (e) { /* details are optional */ }
+  $("updated").textContent = (UPDATED ? "Updated " + UPDATED + ". " : "") + "Tap an item name for details, or + to add it to your order.";
+  renderOrder(); route();
 }
 /* Visitor counter (free Abacus service, no signup). Each browser is counted once; open the page with ?nocount to stop your own visits being counted. */
 async function visitCount() {
