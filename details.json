@@ -7,7 +7,8 @@
       "USB-C, USB-A, Surface Connect and microSD card slot",
       "Wi-Fi 6 and Bluetooth 5.0",
       "Stereo speakers with Dolby Atmos",
-      "Light and portable at about 770 g"
+      "Light and portable at about 770 g",
+      "Keyboard cover included"
     ],
     "specs": {
       "Display": "12.3-inch PixelSense, 2736 x 1824 (267 PPI), 3:2, 10-point multi-touch",
@@ -19,7 +20,7 @@
       "Weight": "770 g (i5 model, without Type Cover)",
       "Dimensions": "292 x 201 x 8.5 mm"
     },
-    "notes": "Specs are the manufacturer's published figures for this model. Battery life is the figure for a new unit, so a pre-owned battery will give less. Options that varied when new, such as a fingerprint reader or backlit keyboard, differ between units, so ask me if you need a specific one. Keyboard cover and pen are sold separately by Microsoft, so ask me what comes with the unit."
+    "notes": "Specs are the manufacturer's published figures for this model. Battery life is the figure for a new unit, so a pre-owned battery will give less. Options that varied when new, such as a fingerprint reader or backlit keyboard, differ between units, so ask me if you need a specific one. Keyboard cover included. Pen not included."
   },
   "thinkpad-l13-yoga": {
     "about": "Lenovo ThinkPad L13 Yoga Gen 2 is a compact 13.3-inch business 2-in-1 with a 360 degree hinge, a 10-point touchscreen and a strong set of ports including Thunderbolt 4 and full-size HDMI. It has an aluminium top, a spill-resistant keyboard, a camera privacy shutter and has passed MIL-STD-810H durability tests.",
@@ -29,7 +30,8 @@
       "MIL-STD-810H tested for durability",
       "Camera privacy shutter, TPM 2.0 and Kensington lock slot",
       "Spill-resistant ThinkPad keyboard",
-      "Fast charge to 80% in about an hour with the 65 W adapter"
+      "Fast charge to 80% in about an hour with the 65 W adapter",
+      "Pen included"
     ],
     "specs": {
       "Display": "13.3-inch Full HD (1920 x 1080) IPS, 300 nits, 10-point touch",
@@ -38,13 +40,13 @@
       "Audio": "2 x 2 W stereo speakers, Dolby Audio Premium, dual microphones",
       "Wireless": "Bluetooth 5.1 (Wi-Fi 6 or Wi-Fi 5 depending on configuration)",
       "Battery": "46 Wh, Rapid Charge to 80% in 1 hour with 65 W adapter",
-      "Pen": "Supports ThinkPad Pen Pro (garage slot on pen models only)",
+      "Pen": "ThinkPad Pen Pro, included (stored in the pen garage)",
       "Weight": "From 1.44 kg",
       "Dimensions": "311.5 x 219 x 17.6 mm",
       "Security": "TPM 2.0, Kensington lock slot, BIOS passwords",
       "Durability": "MIL-STD-810H tested; aluminium top cover"
     },
-    "notes": "Specs are the manufacturer's published figures for this model. Battery life is the figure for a new unit, so a pre-owned battery will give less. Options that varied when new, such as a fingerprint reader or backlit keyboard, differ between units, so ask me if you need a specific one. The pen is only included on pen configurations, so ask me about this unit."
+    "notes": "Specs are the manufacturer's published figures for this model. Battery life is the figure for a new unit, so a pre-owned battery will give less. Options that varied when new, such as a fingerprint reader or backlit keyboard, differ between units, so ask me if you need a specific one. Pen included."
   },
   "latitude-7320": {
     "about": "Dell Latitude 7320 Detachable is a premium business tablet with a detachable keyboard, closer to a Surface Pro than a normal laptop. It has a bright 3:2 touchscreen, two Thunderbolt 4 ports, active pen support and front and rear cameras. It weighs under 800 g as a tablet.",
@@ -54,7 +56,8 @@
       "Active pen support",
       "5 MP front camera and 8 MP rear camera",
       "Detachable design: about 789 g as a tablet",
-      "TPM 2.0 and Dell SafeBIOS security"
+      "TPM 2.0 and Dell SafeBIOS security",
+      "Detachable keyboard included"
     ],
     "specs": {
       "Display": "13.0-inch 3:2 FHD+ (1920 x 1280), 500 nits, ComfortView Plus, Gorilla Glass touch",
@@ -67,7 +70,7 @@
       "Dimensions": "Tablet 288.4 x 207.9 x 8.44 mm",
       "Security": "TPM 2.0 (FIPS 140-2 certified)"
     },
-    "notes": "Specs are the manufacturer's published figures for this model. Battery life is the figure for a new unit, so a pre-owned battery will give less. Options that varied when new, such as a fingerprint reader or backlit keyboard, differ between units, so ask me if you need a specific one. Dell sells the keyboard and pen separately, so ask me whether this unit includes them."
+    "notes": "Specs are the manufacturer's published figures for this model. Battery life is the figure for a new unit, so a pre-owned battery will give less. Options that varied when new, such as a fingerprint reader or backlit keyboard, differ between units, so ask me if you need a specific one. Keyboard included. Pen not included (Dell sells it separately)."
   },
   "latitude-3420": {
     "about": "Dell Latitude 3420 is a no-fuss 14-inch business laptop with a full set of ports (HDMI, USB-A, USB-C, Gigabit Ethernet and a microSD slot), which makes it easy to connect to monitors, networks and older accessories without a dock. It is a solid choice for office work, study and general use.",
@@ -146,9 +149,10 @@
     "notes": "Specs are the manufacturer's published figures for this model. Battery life is the figure for a new unit, so a pre-owned battery will give less. Options that varied when new, such as a fingerprint reader or backlit keyboard, differ between units, so ask me if you need a specific one."
   },
   "acer-travelmate-p414": {
-    "about": "Acer TravelMate Spin P4 (P414) is a 14-inch business 2-in-1 with a Full HD multi-touch screen, a long-lasting 56 Wh battery and a wide set of ports including Thunderbolt 4, HDMI and Gigabit Ethernet. It suits study and light office work.",
+    "about": "Acer TravelMate Spin P4 (P414) is a 14-inch business 2-in-1 with a Full HD screen that folds back 360 degrees, a 56 Wh battery and a wide set of ports including Thunderbolt 4, HDMI and Gigabit Ethernet. Please note: the touchscreen on this unit is not working, so it is used as a normal laptop with keyboard and touchpad. The screen and everything else works normally.",
     "highlights": [
-      "14-inch Full HD multi-touch screen, 2-in-1 design",
+      "Touchscreen not working. Use it with the keyboard and touchpad",
+      "14-inch Full HD screen, flips back 360 degrees",
       "Thunderbolt 4, two USB-A, HDMI, Gigabit Ethernet and microSD",
       "56 Wh battery, rated up to 13.5 hours when new",
       "Wi-Fi 6 and Bluetooth 5.0",
@@ -156,7 +160,8 @@
       "Backlit keyboard (on the Acer model listed)"
     ],
     "specs": {
-      "Display": "14-inch Full HD (1920 x 1080) IPS, multi-touch",
+      "Touchscreen": "Not working on this unit",
+      "Display": "14-inch Full HD (1920 x 1080) IPS",
       "Ports": "1 x USB-C 3.2 Gen 2 (Thunderbolt 4, DisplayPort, charging), 2 x USB-A 3.2 Gen 2, HDMI, RJ-45 Gigabit Ethernet, microSD reader",
       "Wireless": "Wi-Fi 6 (802.11ax), Bluetooth 5.0",
       "Battery": "56 Wh 3-cell, up to 13.5 hours (Acer figure for a new unit)",
@@ -165,7 +170,7 @@
       "Dimensions": "325 x 236 x 17.9 mm",
       "Security": "Fingerprint reader, TPM, Kensington lock, Acer ProShield Plus"
     },
-    "notes": "Specs are the manufacturer's published figures for this model. Battery life is the figure for a new unit, so a pre-owned battery will give less. Options that varied when new, such as a fingerprint reader or backlit keyboard, differ between units, so ask me if you need a specific one. Specs follow Acer's TMP414RN-51 model. An active stylus came with that model when new, so ask me whether one is included."
+    "notes": "Specs are the manufacturer's published figures for this model. Battery life is the figure for a new unit, so a pre-owned battery will give less. Options that varied when new, such as a fingerprint reader or backlit keyboard, differ between units, so ask me if you need a specific one. The touchscreen on this unit does not work."
   },
   "galaxy-a17": {
     "about": "Samsung Galaxy A17 5G is a big-screen everyday phone with a bright 6.7-inch Super AMOLED display, a 50 MP main camera with optical stabilisation and a 5000 mAh battery. It runs Android 15 and Samsung promises up to six major Android updates.",
@@ -214,7 +219,7 @@
       "Dimensions": "168.8 x 79.9 x 9.9 mm",
       "Released": "July 2022"
     },
-    "notes": "Specs are the manufacturer's published figures for this model. Ask me about the battery condition and whether a charger is included."
+    "notes": "Specs are the manufacturer's published figures for this model. Battery is in good condition. Charger not included."
   },
   "surface-dock-2": {
     "about": "Microsoft Surface Dock 2 turns one Surface Connect cable into eight extra ports: four USB-C, two USB-A, Gigabit Ethernet and an audio jack. It sends power to the Surface at up to 120 W and supports two 4K displays at 60 Hz on newer Surface devices (Surface Pro 7 and later).",
@@ -295,7 +300,8 @@
       "Intel Evo platform, 11th Gen Core i5-1135G7, Intel Iris Xe graphics",
       "Classic ThinkPad keyboard with red TrackPoint",
       "Dolby Atmos speakers and a camera privacy shutter",
-      "57 Wh battery with Rapid Charge"
+      "57 Wh battery with Rapid Charge",
+      "Pen included, stored in the built-in garage"
     ],
     "specs": {
       "Model": "Lenovo ThinkPad X1 Yoga Gen 6 (20Y0S13W00)",
@@ -316,6 +322,6 @@
       "Operating system": "Windows 11",
       "Manufactured": "2022"
     },
-    "notes": "Specs are the manufacturer's published figures for this model. Battery life is the figure for a new unit, so a pre-owned battery will give less. Options that varied when new, such as a fingerprint reader or backlit keyboard, differ between units, so ask me if you need a specific one. The pen garage is built in. Ask me whether a pen is included."
+    "notes": "Specs are the manufacturer's published figures for this model. Battery life is the figure for a new unit, so a pre-owned battery will give less. Options that varied when new, such as a fingerprint reader or backlit keyboard, differ between units, so ask me if you need a specific one. Pen included (stored in the built-in pen garage)."
   }
 }
