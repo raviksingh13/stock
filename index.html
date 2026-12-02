@@ -152,7 +152,7 @@ textarea { min-height: 64px; resize: vertical; }
   <h1>Laptop Stock List</h1>
   <p class="sub" id="updated"></p>
   <ul class="facts">
-    <li>Pre-owned</li><li>Pick-up in Bowden SA 5007</li><li>Prices in AUD</li><li>Confirmed on WhatsApp</li>
+    <li>Pre-owned</li><li>Pick-up in Bowden SA 5007</li><li>Prices in AUD</li><li>Confirmed by reply</li>
   </ul>
   <div class="layout">
   <div class="main">
@@ -176,22 +176,25 @@ textarea { min-height: 64px; resize: vertical; }
 
   <section class="order" id="order" aria-labelledby="order-h">
     <h2 id="order-h">Your order</h2>
-    <p class="empty" id="empty">Nothing added yet. Use + on any item above, or just message me with a question.</p>
+    <p class="empty" id="empty">Nothing added yet. Use + on any item above, or just send me a question.</p>
     <ul class="lines" id="lines"></ul>
     <div class="total" id="totalrow" hidden><span>Total</span><span id="total"></span></div>
     <label for="who">Your name</label>
     <input type="text" id="who" autocomplete="name" placeholder="e.g. Sam">
+    <label for="contact">Your email or phone</label>
+    <input type="text" id="contact" autocomplete="email" placeholder="So I can reply to you">
     <label for="note">Note (optional)</label>
     <textarea id="note" placeholder="Pick-up day or time, questions"></textarea>
+    <input type="checkbox" id="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
     <div class="actions">
-      <a class="btn primary" id="send" href="#" target="_blank" rel="noopener" aria-disabled="false">Message me on WhatsApp</a>
+      <button class="btn primary" id="send" type="button">Send order by email</button>
       <button class="btn" id="copy" type="button">Copy order message</button>
     </div>
-    <p class="hint" id="hint">No need to pick anything first. Opens WhatsApp so you can ask me a question.</p>
+    <p class="hint" id="hint" role="status" aria-live="polite">No need to pick anything first. You can also just send me a question.</p>
   </section>
   </aside>
   </div>
-  <p class="foot">Stock is limited. An order is only confirmed once I reply on WhatsApp.</p>
+  <p class="foot">Stock is limited. An order is only confirmed once I reply.</p>
   <p class="foot" id="visits" hidden></p>
 </div>
 
@@ -385,29 +388,57 @@ function renderOrder() {
   $("empty").hidden = picked.length > 0;
   $("totalrow").hidden = picked.length === 0;
   $("total").textContent = money(known) + (unknown ? " + items to confirm" : "");
-  const send = $("send");
-  send.setAttribute("aria-disabled", "false");
-  $("copy").disabled = false;
   const bar = $("bar"); bar.hidden = picked.length === 0;
   $("barsum").textContent = count + (count === 1 ? " item" : " items") + " · " + money(known) + (unknown ? " +" : "");
-  const base = /^https:\/\/wa\.me\//.test(WHATSAPP) ? WHATSAPP.replace(/[?#].*$/, "") : WHATSAPP ? "https://wa.me/" + WHATSAPP.replace(/\D/g, "") : "https://wa.me/";
-  send.href = base + "?text=" + encodeURIComponent(orderText());
-  send.textContent = picked.length ? "Send order on WhatsApp" : "Message me on WhatsApp";
+  $("send").textContent = picked.length ? "Send order by email" : "Send question by email";
   $("copy").textContent = picked.length ? "Copy order message" : "Copy message";
-  $("hint").textContent = picked.length
-    ? (WHATSAPP ? "Opens WhatsApp with your order typed in. Press send there to place it." : "Opens WhatsApp so you can choose who to send the order to.")
-    : "No need to pick anything first. Opens WhatsApp so you can ask me a question.";
+  if (!sending) $("hint").textContent = picked.length
+    ? "Sends your order to me by email. I'll reply to the email or phone you give."
+    : "No need to pick anything first. You can also just send me a question.";
 }
+
+// Email is sent through Web3Forms, which forwards it to my inbox, so my address is never on this page.
+// The access key is public by design and only allows sending to the inbox it was created for.
+const FORM_KEY = "0a54bf61-c285-44a3-a244-c8350e9c17e4";
+let sending = false;
+async function sendEmail() {
+  const btn = $("send"), hint = $("hint");
+  const contact = $("contact").value.trim(), note = $("note").value.trim();
+  const picked = ITEMS.filter(i => qty[i.id]);
+  if (!picked.length && !note) { hint.textContent = "Add an item with + or write a question in the note first."; return; }
+  if (!contact) { hint.textContent = "Please add your email or phone so I can reply."; $("contact").focus(); return; }
+  if ($("botcheck").checked) return;
+  sending = true; btn.disabled = true; btn.textContent = "Sending…"; hint.textContent = "";
+  const isMail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact);
+  const who = $("who").value.trim();
+  const body = { access_key: FORM_KEY, subject: (picked.length ? "Stock order" : "Stock question") + (who ? " from " + who : ""),
+    from_name: "Stock list", name: who || "(no name)", message: orderText() + "\nContact: " + contact, botcheck: "" };
+  if (isMail) body.email = contact;
+  try {
+    const r = await fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(body) });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || j.success === false) throw new Error(j.message || "failed");
+    hint.textContent = "Sent. I'll reply to " + contact + " soon.";
+    btn.textContent = "Sent";
+  } catch (e) {
+    hint.textContent = "Couldn't send. Please try again, or use Copy order message.";
+    btn.textContent = picked.length ? "Send order by email" : "Send question by email";
+  }
+  sending = false; btn.disabled = false;
+  setTimeout(renderOrder, 6000);
+}
+$("send").onclick = sendEmail;
 
 $("who").addEventListener("input", renderOrder);
 $("note").addEventListener("input", renderOrder);
+$("contact").addEventListener("input", renderOrder);
 $("review").onclick = () => $("order").scrollIntoView({ block: "start" });
 $("copy").onclick = async () => {
   const t = orderText(), b = $("copy");
-  try { await navigator.clipboard.writeText(t); b.textContent = "Copied. Paste it in WhatsApp"; }
+  try { await navigator.clipboard.writeText(t); b.textContent = "Copied"; }
   catch (e) {
     const ta = document.createElement("textarea"); ta.value = t; document.body.appendChild(ta); ta.select();
-    try { document.execCommand("copy"); b.textContent = "Copied. Paste it in WhatsApp"; } catch (e2) { b.textContent = "Select and copy from the note box"; }
+    try { document.execCommand("copy"); b.textContent = "Copied"; } catch (e2) { b.textContent = "Select and copy from the note box"; }
     ta.remove();
   }
   setTimeout(() => { b.textContent = "Copy order message"; }, 2500);
