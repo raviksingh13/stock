@@ -1,6 +1,7 @@
-#updated,4 Dec 2026
+#updated,6 Dec 2026
 #whatsapp,61416040438
 id,category,name,spec,processor,ram,storage,condition,price,stock,deal_qty,deal_price
+surface-pro-11,Laptops,Microsoft Surface Pro 11th Edition (for Business),13-inch 2-in-1 Windows tablet,Intel Core Ultra 5 236V,16 GB,256 GB SSD,Near-new,1500,1,,
 surface-pro-7-plus,Laptops,Surface Pro 7+,12.3-inch 2-in-1 Windows tablet,Intel Core i5 (11th Gen),16 GB,256 GB SSD,Pre-owned,450,5,,
 thinkpad-l13-yoga,Laptops,Lenovo ThinkPad L13 Yoga Gen 2,13.3-inch 2-in-1,Intel Core i5 (11th Gen),16 GB,256 GB NVMe SSD,Pre-owned,450,4,,
 latitude-7320,Laptops,Dell Latitude 7320 Detachable,13-inch detachable 2-in-1,Intel Core i5 (11th Gen),16 GB,512 GB NVMe SSD,Pre-owned,500,1,,
