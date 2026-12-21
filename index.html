@@ -209,6 +209,7 @@ textarea { min-height: 64px; resize: vertical; }
     <h2 id="qr-h">Scan to message me on WhatsApp</h2>
     <p class="near">Open your phone camera or WhatsApp and scan this code to start a chat.</p>
     <img src="whatsapp-qr.png" alt="WhatsApp QR code. Scan it to start a chat with Ravi" width="220" height="220">
+    <p class="near"><a id="walink" href="https://wa.me/61479152501" target="_blank" rel="noopener">Or tap to chat: 0479 152 501</a></p>
   </section>
 
   <section class="order" id="order" aria-labelledby="order-h">
@@ -269,7 +270,7 @@ function parseStock(text) {
     const line = raw.trim(); if (!line) return;
     if (line[0] === "#") {
       const parts = splitCSV(line.slice(1)); const k = (parts.shift() || "").toLowerCase(); const v = parts.join(",").trim();
-      if (k === "whatsapp") WHATSAPP = v; if (k === "updated") UPDATED = v; return;
+      if (k === "whatsapp") { WHATSAPP = v; const a = document.getElementById("walink"); if (a && /^\d{8,15}$/.test(v)) { a.href = "https://wa.me/" + v; a.textContent = "Or tap to chat: " + (v.startsWith("61") ? "0" + v.slice(2, 5) + " " + v.slice(5, 8) + " " + v.slice(8) : "+" + v); } } if (k === "updated") UPDATED = v; return;
     }
     const cells = splitCSV(line);
     if (!header) { header = cells.map(h => h.toLowerCase()); return; }
