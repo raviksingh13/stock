@@ -188,7 +188,7 @@ textarea { min-height: 64px; resize: vertical; }
   <h1>Laptop Stock List</h1>
   <p class="sub" id="updated"></p>
   <ul class="facts">
-    <li>Pre-owned</li><li>Pick-up in Bowden SA 5007</li><li>Prices in AUD</li><li>Confirmed by reply</li>
+    <li>Pre-owned</li><li>Pick-up in Bowden SA 5007</li><li>Local delivery within 20 km of Adelaide</li><li>Prices in AUD</li><li>Confirmed by reply</li>
   </ul>
   <div class="layout">
   <div class="main">
@@ -202,6 +202,7 @@ textarea { min-height: 64px; resize: vertical; }
     <h2 id="pickup-h">Pick-up location</h2>
     <p class="addr">4 Gibson Street, Bowden SA 5007</p>
     <p class="near">Near Bowden train station.</p>
+    <p class="near">Local delivery available within 20 km of Adelaide. Message me to arrange it.</p>
     <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=4+Gibson+Street+Bowden+SA+5007" target="_blank" rel="noopener">Open in Maps</a>
   </section>
 
@@ -558,7 +559,7 @@ function renderDetail(id) {
   const dl = el("dl", "stbl"); rows.forEach(x => { const r = el("div"); r.appendChild(el("dt", null, x[0])); r.appendChild(el("dd", null, x[1])); dl.appendChild(r); });
   secs.appendChild(section("Specifications", dl));
   if (d.notes) secs.appendChild(section("Condition notes", el("p", null, d.notes)));
-  const ul = el("ul"); ["Pick-up from Bowden SA 5007, near Bowden train station", "Prices in AUD", "Message me with questions or to ask for more photos"].forEach(t => ul.appendChild(el("li", null, t)));
+  const ul = el("ul"); ["Pick-up from Bowden SA 5007, near Bowden train station", "Local delivery available within 20 km of Adelaide", "Prices in AUD", "Message me with questions or to ask for more photos"].forEach(t => ul.appendChild(el("li", null, t)));
   secs.appendChild(section("Buying from me", ul));
   pd.appendChild(secs);
   box.appendChild(pd);
