@@ -1,4 +1,4 @@
-#updated,15 Dec 2026
+#updated,23 Dec 2026
 #whatsapp,61479152501
 id,category,name,spec,processor,ram,storage,condition,price,stock,deal_qty,deal_price
 surface-pro-11,Laptops,Microsoft Surface Pro 11th Edition (for Business),13-inch 2-in-1 Windows tablet,Intel Core Ultra 5 236V,16 GB,256 GB SSD,Near-new,1500,1,,
@@ -6,11 +6,11 @@ surface-pro-7-plus,Laptops,Surface Pro 7+,12.3-inch 2-in-1 Windows tablet,Intel 
 thinkpad-l13-yoga,Laptops,Lenovo ThinkPad L13 Yoga Gen 2,13.3-inch 2-in-1,Intel Core i5 (11th Gen),16 GB,256 GB NVMe SSD,Pre-owned,450,4,,
 latitude-7320,Laptops,Dell Latitude 7320 Detachable,13-inch detachable 2-in-1,Intel Core i5 (11th Gen),16 GB,512 GB NVMe SSD,Pre-owned,500,1,,
 latitude-3420,Laptops,Dell Latitude 3420,14-inch business laptop,Intel Core i5 (11th Gen),16 GB,256 GB SSD,Pre-owned,300,0,,
-latitude-5330,Laptops,Dell Latitude 5330,13.3-inch 2-in-1,Intel Core i5 (12th Gen),16 GB,256 GB SSD,Pre-owned,450,1,,
+latitude-5330,Laptops,Dell Latitude 5330,13.3-inch 2-in-1,Intel Core i5 (12th Gen),16 GB,256 GB SSD,Pre-owned,499,1,,
 latitude-7430,Laptops,Dell Latitude 7430,14-inch 2-in-1,Intel Core i5 (12th Gen),16 GB,256 GB SSD,Pre-owned,550,2,,
 thinkpad-x1-yoga-gen7,Laptops,Lenovo ThinkPad X1 Yoga Gen 7,14-inch 2-in-1,Intel Core (12th Gen),16 GB,256 GB SSD,Pre-owned,,0,,
 thinkpad-x1-yoga-gen6,Laptops,Lenovo ThinkPad X1 Yoga Gen 6,14-inch 2-in-1,Intel Core (11th Gen),16 GB,256 GB SSD,Pre-owned,650,3,,
-latitude-5320,Laptops,Dell Latitude 5320,13.3-inch 2-in-1 touchscreen,Intel Core (11th Gen),16 GB,256 GB SSD,Pre-owned,450,2,,
+latitude-5320,Laptops,Dell Latitude 5320,13.3-inch 2-in-1 touchscreen,Intel Core (11th Gen),16 GB,256 GB SSD,Pre-owned,399,2,,
 latitude-5420,Laptops,Dell Latitude 5420,14-inch business laptop,Intel Core i7 (11th Gen),16 GB,256 GB SSD,Pre-owned,350,0,,
 acer-travelmate-p414,Laptops,Acer TravelMate Spin P414,14-inch 2-in-1 (touchscreen not working),Intel Core i5 (11th Gen),8 GB,256 GB NVMe SSD,Pre-owned,220,0,,
 macbook-air-m1,Laptops,Apple MacBook Air M1 13.3-inch (2020),13.3-inch · Space Grey · 73 battery cycles,Apple M1 (8-core),8 GB,256 GB SSD,Near-new,600,0,,
@@ -18,7 +18,7 @@ ipad-5th-128gb,Tablets,Apple iPad 5th Gen 128GB,9.7-inch · Wi-Fi · Space Grey,
 ipad-5th-32gb,Tablets,Apple iPad 5th Gen 32GB,9.7-inch · Wi-Fi · Space Grey,Apple A9,2 GB,32 GB,Pre-owned,80,0,,
 galaxy-a17,Phones,Samsung Galaxy A17 5G,6.7-inch · 5G,Exynos 1330 (octa-core),4 GB,128 GB,As new,200,0,,
 galaxy-xcover6-pro,Phones,Samsung Galaxy XCover6 Pro,6.6-inch · 5G · rugged,Snapdragon 778G (octa-core),6 GB,128 GB,Pre-owned,250,1,,
-surface-dock-2,Accessories,Microsoft Surface Dock 2,Docking station for Surface devices,,,,Pre-owned,100,8,,
+surface-dock-2,Accessories,Microsoft Surface Dock 2,Docking station for Surface devices,,,,Pre-owned,59,8,,
 allied-keyboard-mouse,Accessories,Allied Stellar Wired Keyboard and Mouse,Wired USB keyboard and mouse set,,,,Boxed,10,40,5,40
 hp-usb-c-dock-g5,Accessories,HP USB-C Dock G5 (5TW10AA),Docking station with 120W power adapter,,,,Used - like new,100,0,,
 dell-optiplex-7470-aio,Desktops,Dell OptiPlex 7470 All-in-One,23.8-inch FHD all-in-one · Windows 11 Home · keyboard and mouse,Intel Core i5-9500 (9th Gen),8 GB,512 GB NVMe SSD,Pre-owned,,2,,
